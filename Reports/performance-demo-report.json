@@ -1,0 +1,28 @@
+﻿{
+    "ReportGenerated":  {
+                            "value":  "\/Date(1759139708366)\/",
+                            "DisplayHint":  2,
+                            "DateTime":  "Monday, September 29, 2025 12:55:08 PM"
+                        },
+    "PerformanceData":  {
+                            "Timestamp":  {
+                                              "value":  "\/Date(1759139700979)\/",
+                                              "DisplayHint":  2,
+                                              "DateTime":  "Monday, September 29, 2025 12:55:00 PM"
+                                          },
+                            "CPUUtilization":  32,
+                            "MemoryUtilizationPercent":  88.05,
+                            "TotalMemoryMB":  16064,
+                            "AvailableMemoryMB":  1920,
+                            "DiskUtilizationPercent":  80.73,
+                            "NetworkActive":  true
+                        },
+    "Analysis":  {
+                     "CPUStatus":  "Normal",
+                     "MemoryStatus":  "High",
+                     "DiskStatus":  "Warning"
+                 },
+    "Recommendations":  [
+                            "Consider increasing system memory or reducing memory usage"
+                        ]
+}

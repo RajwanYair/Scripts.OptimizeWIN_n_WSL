@@ -1,0 +1,215 @@
+{
+  "ValidationSessionId": "17f24717",
+  "StartTime": "2025-09-30T11:57:25.2976042+03:00",
+  "EndTime": "2025-09-30T11:57:48.0628798+03:00",
+  "Duration": "00:00:22",
+  "Summary": {
+    "PassedTests": 10,
+    "TotalTests": 28,
+    "FailedTests": 18
+  },
+  "Results": [
+    {
+      "TestName": "Feature.EnableVHDXOptimization",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableVHDXOptimization\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 326.0,
+      "Timestamp": "2025-09-30T11:57:25.6829775+03:00"
+    },
+    {
+      "TestName": "Feature.EnablePerformanceMonitoring",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnablePerformanceMonitoring\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 47.0,
+      "Timestamp": "2025-09-30T11:57:25.7344609+03:00"
+    },
+    {
+      "TestName": "Feature.EnableWSLOptimization",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableWSLOptimization\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 33.0,
+      "Timestamp": "2025-09-30T11:57:25.7758019+03:00"
+    },
+    {
+      "TestName": "Feature.EnableComponentCleanup",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableComponentCleanup\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 35.0,
+      "Timestamp": "2025-09-30T11:57:25.8212962+03:00"
+    },
+    {
+      "TestName": "Feature.EnableNetworkOptimization",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableNetworkOptimization\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 34.0,
+      "Timestamp": "2025-09-30T11:57:25.86513+03:00"
+    },
+    {
+      "TestName": "Feature.EnableServiceOptimization",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableServiceOptimization\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 32.0,
+      "Timestamp": "2025-09-30T11:57:25.8985444+03:00"
+    },
+    {
+      "TestName": "Feature.EnablePowerOptimization",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnablePowerOptimization\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 25.0,
+      "Timestamp": "2025-09-30T11:57:25.9343502+03:00"
+    },
+    {
+      "TestName": "Feature.EnableGPUOptimization",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableGPUOptimization\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 38.0,
+      "Timestamp": "2025-09-30T11:57:25.975606+03:00"
+    },
+    {
+      "TestName": "Feature.EnableStorageOptimization",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableStorageOptimization\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 22.0,
+      "Timestamp": "2025-09-30T11:57:26.0070743+03:00"
+    },
+    {
+      "TestName": "Feature.EnableMemoryOptimization",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableMemoryOptimization\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 23.0,
+      "Timestamp": "2025-09-30T11:57:26.0369203+03:00"
+    },
+    {
+      "TestName": "Feature.EnableSecurityHardening",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableSecurityHardening\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 22.0,
+      "Timestamp": "2025-09-30T11:57:26.0606038+03:00"
+    },
+    {
+      "TestName": "Feature.EnableApplicationOptimization",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableApplicationOptimization\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 31.0,
+      "Timestamp": "2025-09-30T11:57:26.0980478+03:00"
+    },
+    {
+      "TestName": "Feature.EnableRegistryDeepClean",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableRegistryDeepClean\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 28.0,
+      "Timestamp": "2025-09-30T11:57:26.1273252+03:00"
+    },
+    {
+      "TestName": "Feature.EnableThermalOptimization",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableThermalOptimization\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 22.0,
+      "Timestamp": "2025-09-30T11:57:26.1510869+03:00"
+    },
+    {
+      "TestName": "Feature.EnableNetworkSecurity",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableNetworkSecurity\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 25.0,
+      "Timestamp": "2025-09-30T11:57:26.1788411+03:00"
+    },
+    {
+      "TestName": "Feature.EnableSystemMonitoring",
+      "Status": "Fail",
+      "Message": "Feature execution error: Cannot validate argument on parameter 'OptimizationProfile'. The argument \"-EnableSystemMonitoring\" does not belong to the set \"Conservative,Balanced,Aggressive,Enterprise\" specified by the ValidateSet attribute. Supply an argument that is in the set and then try the command again.",
+      "ExecutionTime": 28.0,
+      "Timestamp": "2025-09-30T11:57:26.2110188+03:00"
+    },
+    {
+      "TestName": "Profile.Conservative",
+      "Status": "Pass",
+      "Message": "Profile executed successfully",
+      "ExecutionTime": 316.0,
+      "Timestamp": "2025-09-30T11:57:26.5495405+03:00"
+    },
+    {
+      "TestName": "Profile.Balanced",
+      "Status": "Pass",
+      "Message": "Profile executed successfully",
+      "ExecutionTime": 309.0,
+      "Timestamp": "2025-09-30T11:57:26.860892+03:00"
+    },
+    {
+      "TestName": "Profile.Aggressive",
+      "Status": "Pass",
+      "Message": "Profile executed successfully",
+      "ExecutionTime": 353.0,
+      "Timestamp": "2025-09-30T11:57:27.2187554+03:00"
+    },
+    {
+      "TestName": "Profile.Enterprise",
+      "Status": "Pass",
+      "Message": "Profile executed successfully",
+      "ExecutionTime": 447.0,
+      "Timestamp": "2025-09-30T11:57:27.6673575+03:00"
+    },
+    {
+      "TestName": "Module.VHDXCompressionEngine_Simple.psm1.Integrity",
+      "Status": "Pass",
+      "Message": "Module loaded with 6 functions",
+      "ExecutionTime": 26.0,
+      "Timestamp": "2025-09-30T11:57:27.6975727+03:00"
+    },
+    {
+      "TestName": "Module.PerformanceAnalytics_Simple.psm1.Integrity",
+      "Status": "Pass",
+      "Message": "Module loaded with 7 functions",
+      "ExecutionTime": 37.0,
+      "Timestamp": "2025-09-30T11:57:27.7355794+03:00"
+    },
+    {
+      "TestName": "Module.WSLOptimization.psm1.Integrity",
+      "Status": "Pass",
+      "Message": "Module loaded with 5 functions",
+      "ExecutionTime": 26.0,
+      "Timestamp": "2025-09-30T11:57:27.7632298+03:00"
+    },
+    {
+      "TestName": "Documentation.README.md",
+      "Status": "Fail",
+      "Message": "Missing sections: Synopsis",
+      "ExecutionTime": 15.0,
+      "Timestamp": "2025-09-30T11:57:27.7851569+03:00"
+    },
+    {
+      "TestName": "Documentation.Documentation.Enhanced_Features_Guide.md",
+      "Status": "Fail",
+      "Message": "Missing sections: Synopsis, Description, Examples",
+      "ExecutionTime": 7.0,
+      "Timestamp": "2025-09-30T11:57:27.7940871+03:00"
+    },
+    {
+      "TestName": "Performance.Startup",
+      "Status": "Pass",
+      "Message": "Startup time: 488 ms",
+      "ExecutionTime": 488.0,
+      "Timestamp": "2025-09-30T11:57:28.3000633+03:00"
+    },
+    {
+      "TestName": "Performance.FullOptimization",
+      "Status": "Pass",
+      "Message": "Full optimization time: 19350 ms",
+      "ExecutionTime": 19350.0,
+      "Timestamp": "2025-09-30T11:57:47.6520961+03:00"
+    },
+    {
+      "TestName": "Performance.MemoryUsage",
+      "Status": "Pass",
+      "Message": "Memory usage: 1.11 MB",
+      "ExecutionTime": 0.0,
+      "Timestamp": "2025-09-30T11:57:48.0524752+03:00"
+    }
+  ],
+  "Environment": {
+    "OSVersion": "Microsoft Windows NT 10.0.26120.0",
+    "MachineName": "SOC-5CG2070WFN",
+    "PowerShellVersion": "7.5.3",
+    "UserName": "ryair"
+  }
+}

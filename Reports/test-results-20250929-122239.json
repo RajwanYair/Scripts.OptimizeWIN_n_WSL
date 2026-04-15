@@ -1,0 +1,62 @@
+﻿{
+    "Tests":  [
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137753604)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:33 PM"
+                                    },
+                      "Status":  "PASS",
+                      "Details":  "",
+                      "Message":  "Module file found",
+                      "TestName":  "ConfigurationManager File Existence"
+                  },
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137754014)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:34 PM"
+                                    },
+                      "Status":  "FAIL",
+                      "Details":  "",
+                      "Message":  "Failed to import module: The running command stopped because the preference variable \"ErrorActionPreference\" or common parameter is set to Stop: At C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\ConfigurationManager.psm1:156 char:5\r\n+     } else {\r\n+     ~\nUnexpected token \u0027}\u0027 in expression or statement.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\ConfigurationManager.psm1:476 char:79\r\n+ ...   Write-Error \"Could not save configuration: $($_.Exception.Message)\"\r\n+                                                                         ~\nThe string is missing the terminator: \".\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\ConfigurationManager.psm1:156 char:12\r\n+     } else {\r\n+            ~\nMissing closing \u0027}\u0027 in statement block or type definition.",
+                      "TestName":  "ConfigurationManager Import"
+                  },
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137755668)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:35 PM"
+                                    },
+                      "Status":  "FAIL",
+                      "Details":  "",
+                      "Message":  "The term \u0027Get-OptimizationConfiguration\u0027 is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.",
+                      "TestName":  "Configuration Integration"
+                  },
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137756137)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:36 PM"
+                                    },
+                      "Status":  "PASS",
+                      "Details":  "",
+                      "Message":  "Logging system functional",
+                      "TestName":  "Logging System"
+                  },
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137756569)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:36 PM"
+                                    },
+                      "Status":  "PASS",
+                      "Details":  "",
+                      "Message":  "Backup directory creation successful",
+                      "TestName":  "Backup System"
+                  }
+              ],
+    "Warnings":  0,
+    "Failed":  2,
+    "Passed":  3
+}

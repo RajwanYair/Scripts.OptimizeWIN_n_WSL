@@ -1,0 +1,225 @@
+{
+  "Version": "4.0",
+  "LastUpdated": "2025-09-29",
+  "Profiles": {
+    "Conservative": {
+      "Name": "Conservative Optimization",
+      "Description": "Safe optimization with minimal risk for corporate environments",
+      "WindowsOptimization": {
+        "CleanCache": true,
+        "OptimizeServices": false,
+        "OptimizeRegistry": false,
+        "OptimizeMemory": false,
+        "AggressiveCleanup": false,
+        "SafeMode": true
+      },
+      "WSLOptimization": {
+        "OptimizeDistribution": true,
+        "CompressVHDX": false,
+        "CleanPackageCache": true,
+        "OptimizeKernel": false,
+        "UpdatePackages": false
+      },
+      "VHDXOptimization": {
+        "EnableOptimization": false,
+        "OptimizationLevel": "Conservative",
+        "CreateBackup": true,
+        "ParallelProcessing": false,
+        "MinimumFileSizeMB": 1000,
+        "MaxConcurrentOptimizations": 1
+      },
+      "PerformanceMonitoring": {
+        "EnableMonitoring": false,
+        "SampleIntervalSeconds": 60,
+        "EnableRealTimeDisplay": false,
+        "EnablePredictiveAnalysis": false,
+        "MonitoringDurationMinutes": 30
+      },
+      "Advanced": {
+        "CreateBackup": true,
+        "RunPerformanceTest": false,
+        "LogLevel": "Standard",
+        "MaxLogSizeMB": 10,
+        "RetryAttempts": 1,
+        "EnableDetailedReporting": false,
+        "ParallelProcessing": false
+      }
+    },
+    "Balanced": {
+      "Name": "Balanced Optimization",
+      "Description": "Balanced optimization for general use with moderate performance gains",
+      "WindowsOptimization": {
+        "CleanCache": true,
+        "OptimizeServices": true,
+        "OptimizeRegistry": false,
+        "OptimizeMemory": true,
+        "AggressiveCleanup": false,
+        "SafeMode": false
+      },
+      "WSLOptimization": {
+        "OptimizeDistribution": true,
+        "CompressVHDX": true,
+        "CleanPackageCache": true,
+        "OptimizeKernel": false,
+        "UpdatePackages": false
+      },
+      "VHDXOptimization": {
+        "EnableOptimization": true,
+        "OptimizationLevel": "Balanced",
+        "CreateBackup": true,
+        "ParallelProcessing": false,
+        "MinimumFileSizeMB": 500,
+        "MaxConcurrentOptimizations": 2
+      },
+      "PerformanceMonitoring": {
+        "EnableMonitoring": true,
+        "SampleIntervalSeconds": 60,
+        "EnableRealTimeDisplay": true,
+        "EnablePredictiveAnalysis": false,
+        "MonitoringDurationMinutes": 60
+      },
+      "Advanced": {
+        "CreateBackup": true,
+        "RunPerformanceTest": true,
+        "LogLevel": "Standard",
+        "MaxLogSizeMB": 15,
+        "RetryAttempts": 3,
+        "EnableDetailedReporting": true,
+        "ParallelProcessing": false
+      }
+    },
+    "Aggressive": {
+      "Name": "Aggressive Optimization",
+      "Description": "Maximum optimization for advanced users and high-performance systems",
+      "WindowsOptimization": {
+        "CleanCache": true,
+        "OptimizeServices": true,
+        "OptimizeRegistry": true,
+        "OptimizeMemory": true,
+        "AggressiveCleanup": true,
+        "SafeMode": false
+      },
+      "WSLOptimization": {
+        "OptimizeDistribution": true,
+        "CompressVHDX": true,
+        "CleanPackageCache": true,
+        "OptimizeKernel": true,
+        "UpdatePackages": true
+      },
+      "VHDXOptimization": {
+        "EnableOptimization": true,
+        "OptimizationLevel": "Aggressive",
+        "CreateBackup": true,
+        "ParallelProcessing": true,
+        "MinimumFileSizeMB": 100,
+        "MaxConcurrentOptimizations": 4
+      },
+      "PerformanceMonitoring": {
+        "EnableMonitoring": true,
+        "SampleIntervalSeconds": 30,
+        "EnableRealTimeDisplay": true,
+        "EnablePredictiveAnalysis": true,
+        "MonitoringDurationMinutes": 120
+      },
+      "Advanced": {
+        "CreateBackup": true,
+        "RunPerformanceTest": true,
+        "LogLevel": "Comprehensive",
+        "MaxLogSizeMB": 25,
+        "RetryAttempts": 5,
+        "EnableDetailedReporting": true,
+        "ParallelProcessing": true
+      }
+    },
+    "Enterprise": {
+      "Name": "Enterprise Optimization",
+      "Description": "Enterprise-grade optimization with full auditing and compliance features",
+      "WindowsOptimization": {
+        "CleanCache": true,
+        "OptimizeServices": true,
+        "OptimizeRegistry": true,
+        "OptimizeMemory": true,
+        "AggressiveCleanup": false,
+        "SafeMode": false
+      },
+      "WSLOptimization": {
+        "OptimizeDistribution": true,
+        "CompressVHDX": true,
+        "CleanPackageCache": true,
+        "OptimizeKernel": true,
+        "UpdatePackages": false
+      },
+      "VHDXOptimization": {
+        "EnableOptimization": true,
+        "OptimizationLevel": "Balanced",
+        "CreateBackup": true,
+        "ParallelProcessing": true,
+        "MinimumFileSizeMB": 200,
+        "MaxConcurrentOptimizations": 3
+      },
+      "PerformanceMonitoring": {
+        "EnableMonitoring": true,
+        "SampleIntervalSeconds": 45,
+        "EnableRealTimeDisplay": true,
+        "EnablePredictiveAnalysis": true,
+        "MonitoringDurationMinutes": 180
+      },
+      "Advanced": {
+        "CreateBackup": true,
+        "RunPerformanceTest": true,
+        "LogLevel": "Enterprise",
+        "MaxLogSizeMB": 50,
+        "RetryAttempts": 5,
+        "EnableDetailedReporting": true,
+        "ParallelProcessing": true,
+        "EnableAuditTrail": true,
+        "EnableComplianceReporting": true,
+        "EnableAutoScheduling": false
+      }
+    }
+  },
+  "Environment": {
+    "DetectedEnvironment": "",
+    "IsCorporateManaged": false,
+    "IsElevated": false,
+    "PowerShellVersion": "",
+    "OperatingSystem": "",
+    "WSLVersion": "",
+    "SupportedVHDXTypes": ["WSL", "Docker", "Hyper-V", "Generic"],
+    "PerformanceCountersAvailable": true
+  },
+  "FeatureFlags": {
+    "EnableVHDXOptimization": true,
+    "EnablePerformanceAnalytics": true,
+    "EnablePredictiveAnalysis": false,
+    "EnableParallelProcessing": false,
+    "EnableAdvancedReporting": true,
+    "EnableCloudIntegration": false,
+    "EnableWebDashboard": false
+  },
+  "SystemRequirements": {
+    "MinimumPowerShellVersion": "5.1",
+    "RequiredModules": [
+      "ConfigurationManager",
+      "WindowsOptimization", 
+      "WSLOptimization",
+      "VHDXCompressionEngine",
+      "PerformanceAnalytics"
+    ],
+    "OptionalModules": [
+      "Hyper-V"
+    ],
+    "MinimumDiskSpaceGB": 5,
+    "MinimumMemoryGB": 4,
+    "RecommendedCPUCores": 4
+  },
+  "ComplianceSettings": {
+    "EnableAuditLogging": true,
+    "RequireBackupBeforeOptimization": true,
+    "MaxAllowedOptimizationImpact": 0.25,
+    "RequireAdministratorApproval": false,
+    "EnableDataRetentionPolicy": true,
+    "DataRetentionDays": 90,
+    "EnableEncryptedLogging": false
+  }
+}

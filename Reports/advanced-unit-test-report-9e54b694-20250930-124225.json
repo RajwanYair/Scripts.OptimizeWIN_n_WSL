@@ -1,0 +1,321 @@
+{
+  "Performance": [],
+  "SystemInfo": {
+    "WindowsVersion": "Windows 10 Enterprise",
+    "TestDate": "2025-09-30 12:42:25",
+    "ComputerName": "SOC-5CG2070WFN",
+    "PowerShellVersion": "7.5.3"
+  },
+  "Summary": {
+    "FailedTests": 16,
+    "SkippedTests": 0,
+    "PassedTests": 0,
+    "TotalTests": 16,
+    "SuccessRate": 0.0
+  },
+  "DetailedResults": [
+    {
+      "TestName": "Feature.VHDX Optimization",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 16,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:22.8132572+03:00"
+    },
+    {
+      "TestName": "Feature.Performance Monitoring",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 3,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:22.8210715+03:00"
+    },
+    {
+      "TestName": "Feature.WSL Optimization",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 0,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:22.8228808+03:00"
+    },
+    {
+      "TestName": "Feature.Component Cleanup",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 0,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:22.8256021+03:00"
+    },
+    {
+      "TestName": "Feature.Network Optimization",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 0,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:22.8366622+03:00"
+    },
+    {
+      "TestName": "Feature.Service Optimization",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 3,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:22.9019619+03:00"
+    },
+    {
+      "TestName": "Feature.Power Optimization",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 1,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:22.9695861+03:00"
+    },
+    {
+      "TestName": "Feature.GPU Optimization",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 2,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:23.0538026+03:00"
+    },
+    {
+      "TestName": "Feature.Storage Optimization",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 1,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:23.4951047+03:00"
+    },
+    {
+      "TestName": "Feature.Memory Optimization",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 0,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:23.65864+03:00"
+    },
+    {
+      "TestName": "Feature.Security Hardening",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 1,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:24.2876564+03:00"
+    },
+    {
+      "TestName": "Feature.Application Optimization",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 1,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:24.552606+03:00"
+    },
+    {
+      "TestName": "Feature.Registry Deep Clean",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 0,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:24.6566243+03:00"
+    },
+    {
+      "TestName": "Feature.Thermal Optimization",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 0,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:24.8488406+03:00"
+    },
+    {
+      "TestName": "Feature.Network Security",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 0,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:24.9276459+03:00"
+    },
+    {
+      "TestName": "Feature.System Monitoring",
+      "Status": "Fail",
+      "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "ExecutionTime": 2,
+      "Category": "Features",
+      "Timestamp": "2025-09-30T12:42:25.1454243+03:00"
+    }
+  ],
+  "Errors": [
+    "Feature.VHDX Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Performance Monitoring: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.WSL Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Component Cleanup: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Network Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Service Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Power Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.GPU Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Storage Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Memory Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Security Hardening: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Application Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Registry Deep Clean: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Thermal Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.Network Security: Exception: A positional parameter cannot be found that accepts argument '+'.",
+    "Feature.System Monitoring: Exception: A positional parameter cannot be found that accepts argument '+'."
+  ],
+  "TestSession": {
+    "SkippedTests": 0,
+    "FailedTests": 16,
+    "StartTime": "2025-09-30T12:42:21.5684333+03:00",
+    "Results": [
+      {
+        "TestName": "Feature.VHDX Optimization",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 16,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:22.8132572+03:00"
+      },
+      {
+        "TestName": "Feature.Performance Monitoring",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 3,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:22.8210715+03:00"
+      },
+      {
+        "TestName": "Feature.WSL Optimization",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 0,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:22.8228808+03:00"
+      },
+      {
+        "TestName": "Feature.Component Cleanup",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 0,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:22.8256021+03:00"
+      },
+      {
+        "TestName": "Feature.Network Optimization",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 0,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:22.8366622+03:00"
+      },
+      {
+        "TestName": "Feature.Service Optimization",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 3,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:22.9019619+03:00"
+      },
+      {
+        "TestName": "Feature.Power Optimization",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 1,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:22.9695861+03:00"
+      },
+      {
+        "TestName": "Feature.GPU Optimization",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 2,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:23.0538026+03:00"
+      },
+      {
+        "TestName": "Feature.Storage Optimization",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 1,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:23.4951047+03:00"
+      },
+      {
+        "TestName": "Feature.Memory Optimization",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 0,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:23.65864+03:00"
+      },
+      {
+        "TestName": "Feature.Security Hardening",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 1,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:24.2876564+03:00"
+      },
+      {
+        "TestName": "Feature.Application Optimization",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 1,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:24.552606+03:00"
+      },
+      {
+        "TestName": "Feature.Registry Deep Clean",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 0,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:24.6566243+03:00"
+      },
+      {
+        "TestName": "Feature.Thermal Optimization",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 0,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:24.8488406+03:00"
+      },
+      {
+        "TestName": "Feature.Network Security",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 0,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:24.9276459+03:00"
+      },
+      {
+        "TestName": "Feature.System Monitoring",
+        "Status": "Fail",
+        "Message": "Exception: A positional parameter cannot be found that accepts argument '+'.",
+        "ExecutionTime": 2,
+        "Category": "Features",
+        "Timestamp": "2025-09-30T12:42:25.1454243+03:00"
+      }
+    ],
+    "SessionId": "9e54b694",
+    "TotalTests": 16,
+    "PassedTests": 0,
+    "Errors": [
+      "Feature.VHDX Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Performance Monitoring: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.WSL Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Component Cleanup: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Network Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Service Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Power Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.GPU Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Storage Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Memory Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Security Hardening: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Application Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Registry Deep Clean: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Thermal Optimization: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.Network Security: Exception: A positional parameter cannot be found that accepts argument '+'.",
+      "Feature.System Monitoring: Exception: A positional parameter cannot be found that accepts argument '+'."
+    ],
+    "Performance": []
+  }
+}

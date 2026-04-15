@@ -1,0 +1,33 @@
+{
+  "SessionId": "e9bc93bf",
+  "StartTime": "2025-09-30T10:06:03.384077+03:00",
+  "EndTime": "2025-09-30T10:06:12.088192+03:00",
+  "Duration": "00:00:08",
+  "OptimizationProfile": "Enterprise",
+  "Results": [
+    {
+      "Type": "Performance Analysis",
+      "CPUUtilization": 24.0,
+      "MemoryUtilization": 87.82,
+      "DiskUtilization": 81.32,
+      "WSLDistributions": 2,
+      "VHDXSizeGB": 40.61,
+      "Status": "Completed",
+      "Recommendations": [
+        "High memory usage detected - consider increasing RAM or closing applications",
+        "Large VHDX files detected - VHDX optimization recommended"
+      ]
+    }
+  ],
+  "Errors": [],
+  "Warnings": [
+    "Limited privileges - some optimizations may not be available"
+  ],
+  "Summary": {
+    "TotalWarnings": 1,
+    "SpaceSaved": null,
+    "TotalErrors": 0,
+    "VHDXOptimizations": 0,
+    "TotalOptimizations": 1
+  }
+}

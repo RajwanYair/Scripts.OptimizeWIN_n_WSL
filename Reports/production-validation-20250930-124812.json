@@ -1,0 +1,168 @@
+{
+  "TotalTests": 22,
+  "TestStartTime": "2025-09-30T12:47:55.533467+03:00",
+  "SystemInfo": {
+    "UserName": "ryair",
+    "ComputerName": "SOC-5CG2070WFN",
+    "IsAdmin": false,
+    "PowerShellVersion": "7.5.3"
+  },
+  "TestResults": [
+    {
+      "TestName": "Structure.Config",
+      "Status": "PASS",
+      "Message": "Directory exists and accessible",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.5864628+03:00"
+    },
+    {
+      "TestName": "Structure.Documentation",
+      "Status": "PASS",
+      "Message": "Directory exists and accessible",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.6089603+03:00"
+    },
+    {
+      "TestName": "Structure.Legacy",
+      "Status": "PASS",
+      "Message": "Directory exists and accessible",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.6301248+03:00"
+    },
+    {
+      "TestName": "Structure.Modules",
+      "Status": "PASS",
+      "Message": "Directory exists and accessible",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.6499571+03:00"
+    },
+    {
+      "TestName": "Structure.Reports",
+      "Status": "PASS",
+      "Message": "Directory exists and accessible",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.6835008+03:00"
+    },
+    {
+      "TestName": "Structure.Scripts",
+      "Status": "PASS",
+      "Message": "Directory exists and accessible",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.6989166+03:00"
+    },
+    {
+      "TestName": "Structure.Tests",
+      "Status": "PASS",
+      "Message": "Directory exists and accessible",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.7144018+03:00"
+    },
+    {
+      "TestName": "MainScript.Exists",
+      "Status": "PASS",
+      "Message": "Main optimization script found",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.7314574+03:00"
+    },
+    {
+      "TestName": "MainScript.Structure",
+      "Status": "PASS",
+      "Message": "Script has proper PowerShell structure",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.7478889+03:00"
+    },
+    {
+      "TestName": "Module.VHDXCompressionEngine_Simple",
+      "Status": "PASS",
+      "Message": "Module file exists",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.7959069+03:00"
+    },
+    {
+      "TestName": "Module.PerformanceAnalytics_Simple",
+      "Status": "PASS",
+      "Message": "Module file exists",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.8002376+03:00"
+    },
+    {
+      "TestName": "Module.WSLOptimization",
+      "Status": "PASS",
+      "Message": "Module file exists",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.8136294+03:00"
+    },
+    {
+      "TestName": "Config.Structure",
+      "Status": "FAIL",
+      "Message": "Configuration file missing required sections",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.8326118+03:00"
+    },
+    {
+      "TestName": "Docs.README",
+      "Status": "PASS",
+      "Message": "Documentation complete and substantial",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.8470952+03:00"
+    },
+    {
+      "TestName": "Docs.Documentation.Enhanced_Features_Guide",
+      "Status": "PASS",
+      "Message": "Documentation complete and substantial",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:47:55.8523534+03:00"
+    },
+    {
+      "TestName": "Functional.BasicTest",
+      "Status": "FAIL",
+      "Message": "Basic test failed with exit code: 740",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:48:07.3835682+03:00"
+    },
+    {
+      "TestName": "Functional.ComprehensiveTest",
+      "Status": "FAIL",
+      "Message": "Skipped due to basic test failure",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:48:07.4093335+03:00"
+    },
+    {
+      "TestName": "Requirements.PowerShellVersion",
+      "Status": "PASS",
+      "Message": "PowerShell 7.5.3 is supported",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:48:07.4250282+03:00"
+    },
+    {
+      "TestName": "Requirements.WindowsVersion",
+      "Status": "PASS",
+      "Message": "Windows 10/11 detected",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:48:07.4622323+03:00"
+    },
+    {
+      "TestName": "Requirements.DiskSpace",
+      "Status": "PASS",
+      "Message": "35.7 GB free space available",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:48:12.2495202+03:00"
+    },
+    {
+      "TestName": "Security.AdminRights",
+      "Status": "FAIL",
+      "Message": "Limited privileges - some optimizations may not work",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:48:12.2549863+03:00"
+    },
+    {
+      "TestName": "Security.ExecutionPolicy",
+      "Status": "PASS",
+      "Message": "Execution policy (RemoteSigned) allows script execution",
+      "Details": "",
+      "Timestamp": "2025-09-30T12:48:12.4599802+03:00"
+    }
+  ],
+  "PassedTests": 18,
+  "FailedTests": 4
+}

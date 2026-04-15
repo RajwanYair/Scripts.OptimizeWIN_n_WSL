@@ -1,0 +1,35 @@
+{
+  "SessionId": "402e1fbb",
+  "StartTime": "2025-09-30T10:11:42.1019341+03:00",
+  "EndTime": "2025-09-30T10:11:55.7610039+03:00",
+  "Duration": "00:00:13",
+  "OptimizationProfile": "Balanced",
+  "Results": [
+    {
+      "Type": "Performance Analysis",
+      "CPUUtilization": 100.0,
+      "MemoryUtilization": 91.76,
+      "DiskUtilization": 99.28,
+      "WSLDistributions": 2,
+      "VHDXSizeGB": 40.61,
+      "Status": "Completed",
+      "Recommendations": [
+        "High CPU usage detected - consider optimizing running processes",
+        "High memory usage detected - consider increasing RAM or closing applications",
+        "Critical disk space - immediate cleanup recommended",
+        "Large VHDX files detected - VHDX optimization recommended"
+      ]
+    }
+  ],
+  "Errors": [],
+  "Warnings": [
+    "Limited privileges - some optimizations may not be available"
+  ],
+  "Summary": {
+    "TotalWarnings": 1,
+    "SpaceSaved": null,
+    "TotalErrors": 0,
+    "VHDXOptimizations": 0,
+    "TotalOptimizations": 1
+  }
+}

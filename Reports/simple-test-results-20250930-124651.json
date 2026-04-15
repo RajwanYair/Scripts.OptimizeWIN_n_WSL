@@ -1,0 +1,87 @@
+[
+  {
+    "Feature": "EnableVHDXOptimization",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableVHDXOptimization'."
+  },
+  {
+    "Feature": "EnablePerformanceMonitoring",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnablePerformanceMonitoring'."
+  },
+  {
+    "Feature": "EnableWSLOptimization",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableWSLOptimization'."
+  },
+  {
+    "Feature": "EnableComponentCleanup",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableComponentCleanup'."
+  },
+  {
+    "Feature": "EnableNetworkOptimization",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableNetworkOptimization'."
+  },
+  {
+    "Feature": "EnableServiceOptimization",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableServiceOptimization'."
+  },
+  {
+    "Feature": "EnablePowerOptimization",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnablePowerOptimization'."
+  },
+  {
+    "Feature": "EnableGPUOptimization",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableGPUOptimization'."
+  },
+  {
+    "Feature": "EnableStorageOptimization",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableStorageOptimization'."
+  },
+  {
+    "Feature": "EnableMemoryOptimization",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableMemoryOptimization'."
+  },
+  {
+    "Feature": "EnableSecurityHardening",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableSecurityHardening'."
+  },
+  {
+    "Feature": "EnableApplicationOptimization",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableApplicationOptimization'."
+  },
+  {
+    "Feature": "EnableRegistryDeepClean",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableRegistryDeepClean'."
+  },
+  {
+    "Feature": "EnableThermalOptimization",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableThermalOptimization'."
+  },
+  {
+    "Feature": "EnableNetworkSecurity",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableNetworkSecurity'."
+  },
+  {
+    "Feature": "EnableSystemMonitoring",
+    "Status": "ERROR",
+    "Message": "A positional parameter cannot be found that accepts argument '-EnableSystemMonitoring'."
+  },
+  {
+    "Feature": "FullIntegration",
+    "Status": "FAIL",
+    "Message": "Integration test failed"
+  }
+]

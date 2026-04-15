@@ -1,0 +1,96 @@
+{
+  "SessionId": "27f3ea17",
+  "StartTime": "2025-09-30T12:49:50.1156273+03:00",
+  "EndTime": "2025-09-30T12:50:12.5208494+03:00",
+  "Duration": "00:00:22",
+  "OptimizationProfile": "Enterprise",
+  "Results": [
+    {
+      "Type": "Performance Analysis",
+      "CPUUtilization": 100.0,
+      "MemoryUtilization": 90.87,
+      "DiskUtilization": 84.88,
+      "WSLDistributions": 2,
+      "VHDXSizeGB": 40.64,
+      "Status": "Completed",
+      "Recommendations": [
+        "High CPU usage detected - consider optimizing running processes",
+        "High memory usage detected - consider increasing RAM or closing applications",
+        "Large VHDX files detected - VHDX optimization recommended"
+      ]
+    },
+    {
+      "Type": "Component Store Cleanup",
+      "Status": "Simulated",
+      "Profile": "Enterprise",
+      "InitialSizeGB": null
+    },
+    {
+      "Type": "Network Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Service Optimization",
+      "Status": "Simulated",
+      "Services": [
+        "Fax",
+        "Spooler",
+        "RemoteRegistry",
+        "TapiSrv",
+        "RetailDemo"
+      ]
+    },
+    {
+      "Type": "Power Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "GPU Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Storage Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Memory Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Security Hardening",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Application Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Registry Deep Clean",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Thermal Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Network Security",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "System Monitoring",
+      "Status": "Simulated"
+    }
+  ],
+  "Errors": [],
+  "Warnings": [
+    "Limited privileges - some optimizations may not be available",
+    "No WSL distributions detected"
+  ],
+  "Summary": {
+    "TotalOptimizations": 14,
+    "VHDXOptimizations": 0,
+    "TotalWarnings": 2,
+    "TotalErrors": 0,
+    "SpaceSaved": null
+  }
+}

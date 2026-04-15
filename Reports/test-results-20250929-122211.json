@@ -1,0 +1,84 @@
+﻿{
+    "Tests":  [
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137730121)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:10 PM"
+                                    },
+                      "Status":  "PASS",
+                      "Details":  "",
+                      "Message":  "Module file found",
+                      "TestName":  "ConfigurationManager File Existence"
+                  },
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137730349)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:10 PM"
+                                    },
+                      "Status":  "FAIL",
+                      "Details":  "",
+                      "Message":  "Failed to import module: The running command stopped because the preference variable \"ErrorActionPreference\" or common parameter is set to Stop: At C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\ConfigurationManager.psm1:156 char:5\r\n+     } else {\r\n+     ~\nUnexpected token \u0027}\u0027 in expression or statement.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\ConfigurationManager.psm1:476 char:79\r\n+ ...   Write-Error \"Could not save configuration: $($_.Exception.Message)\"\r\n+                                                                         ~\nThe string is missing the terminator: \".\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\ConfigurationManager.psm1:156 char:12\r\n+     } else {\r\n+            ~\nMissing closing \u0027}\u0027 in statement block or type definition.",
+                      "TestName":  "ConfigurationManager Import"
+                  },
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137730577)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:10 PM"
+                                    },
+                      "Status":  "PASS",
+                      "Details":  "",
+                      "Message":  "Module file found",
+                      "TestName":  "WSLOptimization File Existence"
+                  },
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137730752)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:10 PM"
+                                    },
+                      "Status":  "FAIL",
+                      "Details":  "",
+                      "Message":  "Failed to import module: The running command stopped because the preference variable \"ErrorActionPreference\" or common parameter is set to Stop: At C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\WSLOptimization.psm1:281 char:76\r\n+ ...   Command = \"find /tmp -type f -atime +7 -delete 2\u003e/dev/null || true\"\r\n+                                                                  ~~\nThe token \u0027||\u0027 is not a valid statement separator in this version.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\WSLOptimization.psm1:287 char:58\r\n+                 Command = \"rm -rf ~/.cache/* 2\u003e/dev/null || true\"\r\n+                                                          ~~\nThe token \u0027||\u0027 is not a valid statement separator in this version.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\WSLOptimization.psm1:293 char:69\r\n+ ...          Command = \"truncate -s 0 /var/log/*.log 2\u003e/dev/null || true\"\r\n+                                                                  ~~\nThe token \u0027||\u0027 is not a valid statement separator in this version.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\WSLOptimization.psm1:299 char:73\r\n+ ...      Command = \"logrotate -f /etc/logrotate.conf 2\u003e/dev/null || true\"\r\n+                                                                  ~~\nThe token \u0027||\u0027 is not a valid statement separator in this version.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\WSLOptimization.psm1:305 char:90\r\n+ ... ind /lib/modules -name \u0027*.ko\u0027 -atime +30 -delete 2\u003e/dev/null || true\"\r\n+                                                                  ~~\nThe token \u0027||\u0027 is not a valid statement separator in this version.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\WSLOptimization.psm1:311 char:64\r\n+ ...               Command = \"rm -rf /var/cache/man/* 2\u003e/dev/null || true\"\r\n+                                                                  ~~\nThe token \u0027||\u0027 is not a valid statement separator in this version.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\WSLOptimization.psm1:317 char:93\r\n+ ... rf ~/.cache/fontconfig/* /var/cache/fontconfig/* 2\u003e/dev/null || true\"\r\n+                                                                  ~~\nThe token \u0027||\u0027 is not a valid statement separator in this version.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\WSLOptimization.psm1:323 char:85\r\n+ ...  = \"rm -rf ~/.cache/thumbnails/* ~/.thumbnails/* 2\u003e/dev/null || true\"\r\n+                                                                  ~~\nThe token \u0027||\u0027 is not a valid statement separator in this version.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\WSLOptimization.psm1:373 char:2\r\n+ }\r\n+  ~\nThe Try statement is missing its Catch or Finally block.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\WSLOptimization.psm1:478 char:5\r\n+     }\r\n+     ~\nUnexpected token \u0027}\u0027 in expression or statement.\r\n\r\nNot all parse errors were reported.  Correct the reported errors and try again.",
+                      "TestName":  "WSLOptimization Import"
+                  },
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137731559)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:11 PM"
+                                    },
+                      "Status":  "FAIL",
+                      "Details":  "",
+                      "Message":  "The term \u0027Get-OptimizationConfiguration\u0027 is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.",
+                      "TestName":  "Configuration Integration"
+                  },
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137731638)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:11 PM"
+                                    },
+                      "Status":  "PASS",
+                      "Details":  "",
+                      "Message":  "Logging system functional",
+                      "TestName":  "Logging System"
+                  },
+                  {
+                      "Timestamp":  {
+                                        "value":  "\/Date(1759137731677)\/",
+                                        "DisplayHint":  2,
+                                        "DateTime":  "Monday, September 29, 2025 12:22:11 PM"
+                                    },
+                      "Status":  "PASS",
+                      "Details":  "",
+                      "Message":  "Backup directory creation successful",
+                      "TestName":  "Backup System"
+                  }
+              ],
+    "Warnings":  0,
+    "Failed":  3,
+    "Passed":  4
+}

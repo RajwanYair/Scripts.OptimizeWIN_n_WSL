@@ -1,0 +1,76 @@
+{
+  "SessionId": "49ef4c01",
+  "StartTime": "2025-09-30T11:59:38.0719172+03:00",
+  "EndTime": "2025-09-30T12:00:01.6190182+03:00",
+  "Duration": "00:00:23",
+  "OptimizationProfile": "Enterprise",
+  "Results": [
+    {
+      "Type": "Performance Analysis",
+      "CPUUtilization": 94.0,
+      "MemoryUtilization": 92.72,
+      "DiskUtilization": 81.9,
+      "WSLDistributions": 2,
+      "VHDXSizeGB": 40.64,
+      "Status": "Completed",
+      "Recommendations": [
+        "High CPU usage detected - consider optimizing running processes",
+        "High memory usage detected - consider increasing RAM or closing applications",
+        "Large VHDX files detected - VHDX optimization recommended"
+      ]
+    },
+    {
+      "Type": "Component Store Cleanup",
+      "Status": "Simulated",
+      "Profile": "Enterprise",
+      "InitialSizeGB": null
+    },
+    {
+      "Type": "Network Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Service Optimization",
+      "Status": "Simulated",
+      "Services": [
+        "Fax",
+        "Spooler",
+        "RemoteRegistry",
+        "TapiSrv",
+        "RetailDemo"
+      ]
+    },
+    {
+      "Type": "Power Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "GPU Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Storage Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Memory Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Security Hardening",
+      "Status": "Simulated"
+    }
+  ],
+  "Errors": [],
+  "Warnings": [
+    "Limited privileges - some optimizations may not be available",
+    "No WSL distributions detected"
+  ],
+  "Summary": {
+    "TotalWarnings": 2,
+    "SpaceSaved": null,
+    "TotalErrors": 0,
+    "VHDXOptimizations": 0,
+    "TotalOptimizations": 9
+  }
+}

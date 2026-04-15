@@ -1,0 +1,233 @@
+{
+  "TestSessionId": "6236ef1a",
+  "StartTime": "2025-09-30T11:55:23.6587181+03:00",
+  "EndTime": "2025-09-30T11:55:30.6193617+03:00",
+  "Duration": "00:00:06",
+  "Summary": {
+    "FailedTests": 0,
+    "PassTests": 6,
+    "TotalTests": 23,
+    "SkippedTests": 0,
+    "PassedTests": 0,
+    "FailTests": 17,
+    "ErrorTests": 0
+  },
+  "UnitTests": [
+    {
+      "TestName": "Invoke-VHDXOptimization.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 469.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:24.4982281+03:00"
+    },
+    {
+      "TestName": "Invoke-PerformanceMonitoring.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 296.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:24.8438652+03:00"
+    },
+    {
+      "TestName": "Invoke-WSLAdvancedOptimization.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 316.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:25.4358741+03:00"
+    },
+    {
+      "TestName": "Invoke-SystemOptimization.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 293.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:25.8503363+03:00"
+    },
+    {
+      "TestName": "Invoke-WindowsComponentCleanup.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 324.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:26.212913+03:00"
+    },
+    {
+      "TestName": "Invoke-NetworkOptimization.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 295.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:26.5676785+03:00"
+    },
+    {
+      "TestName": "Invoke-ServiceOptimization.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 240.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:26.8468141+03:00"
+    },
+    {
+      "TestName": "Invoke-PowerOptimization.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 250.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:27.2316322+03:00"
+    },
+    {
+      "TestName": "Invoke-GPUOptimization.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 361.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:27.651808+03:00"
+    },
+    {
+      "TestName": "Invoke-StorageOptimization.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 333.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:28.0655589+03:00"
+    },
+    {
+      "TestName": "Invoke-MemoryOptimization.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 335.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:28.4153833+03:00"
+    },
+    {
+      "TestName": "Invoke-SecurityHardening.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 297.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:28.7655298+03:00"
+    },
+    {
+      "TestName": "Invoke-ApplicationOptimization.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 286.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:29.0903462+03:00"
+    },
+    {
+      "TestName": "Invoke-RegistryDeepClean.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 242.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:29.3634717+03:00"
+    },
+    {
+      "TestName": "Invoke-ThermalOptimization.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 286.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:29.6511615+03:00"
+    },
+    {
+      "TestName": "Invoke-NetworkSecurity.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 233.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:29.9854628+03:00"
+    },
+    {
+      "TestName": "Invoke-SystemMonitoring.Exists",
+      "Category": "Unit",
+      "Status": "Fail",
+      "Message": "Function not found",
+      "ExecutionTime": 274.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:30.3380377+03:00"
+    },
+    {
+      "TestName": "Module.VHDXCompressionEngine_Simple.psm1.Load",
+      "Category": "Unit",
+      "Status": "Pass",
+      "Message": "Module loaded successfully",
+      "ExecutionTime": 48.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:30.4216732+03:00"
+    },
+    {
+      "TestName": "Module.VHDXCompressionEngine_Simple.psm1.Functions",
+      "Category": "Unit",
+      "Status": "Pass",
+      "Message": "Found 6 exported functions",
+      "ExecutionTime": 93.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:30.4662649+03:00"
+    },
+    {
+      "TestName": "Module.PerformanceAnalytics_Simple.psm1.Load",
+      "Category": "Unit",
+      "Status": "Pass",
+      "Message": "Module loaded successfully",
+      "ExecutionTime": 42.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:30.5103479+03:00"
+    },
+    {
+      "TestName": "Module.PerformanceAnalytics_Simple.psm1.Functions",
+      "Category": "Unit",
+      "Status": "Pass",
+      "Message": "Found 7 exported functions",
+      "ExecutionTime": 74.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:30.5417221+03:00"
+    },
+    {
+      "TestName": "Module.WSLOptimization.psm1.Load",
+      "Category": "Unit",
+      "Status": "Pass",
+      "Message": "Module loaded successfully",
+      "ExecutionTime": 46.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:30.5948798+03:00"
+    },
+    {
+      "TestName": "Module.WSLOptimization.psm1.Functions",
+      "Category": "Unit",
+      "Status": "Pass",
+      "Message": "Found 5 exported functions",
+      "ExecutionTime": 57.0,
+      "Metrics": {},
+      "Timestamp": "2025-09-30T11:55:30.6056896+03:00"
+    }
+  ],
+  "IntegrationTests": [],
+  "RegressionTests": [],
+  "PerformanceTests": [],
+  "Environment": {
+    "OSVersion": "Microsoft Windows NT 10.0.26120.0",
+    "MachineName": "SOC-5CG2070WFN",
+    "PowerShellVersion": "7.5.3",
+    "UserName": "ryair"
+  }
+}

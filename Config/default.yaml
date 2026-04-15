@@ -1,0 +1,452 @@
+# Professional Windows & WSL Optimization Suite Configuration
+# Version: 4.0
+# Last Updated: 2025-10-20
+# Format: YAML (preferred over JSON for readability and comments)
+
+version: "4.0"
+last_updated: "2025-10-20"
+
+# ============================================================================
+# OPTIMIZATION PROFILES
+# ============================================================================
+# Multiple profiles to suit different environments and risk tolerances
+
+profiles:
+  conservative:
+    name: "Conservative Optimization"
+    description: "Safe optimization with minimal risk for corporate environments"
+    
+    windows_optimization:
+      clean_cache: true
+      optimize_services: false
+      optimize_registry: false
+      optimize_memory: false
+      aggressive_cleanup: false
+      safe_mode: true
+    
+    wsl_optimization:
+      optimize_distribution: true
+      compress_vhdx: false
+      clean_package_cache: true
+      optimize_kernel: false
+      update_packages: false
+    
+    vhdx_optimization:
+      enable_optimization: false
+      optimization_level: "Conservative"
+      create_backup: true
+      parallel_processing: false
+      minimum_file_size_mb: 1000
+      max_concurrent_optimizations: 1
+    
+    performance_monitoring:
+      enable_monitoring: false
+      sample_interval_seconds: 60
+      enable_realtime_display: false
+      enable_predictive_analysis: false
+      monitoring_duration_minutes: 30
+    
+    advanced:
+      create_backup: true
+      run_performance_test: false
+      log_level: "Standard"
+      max_log_size_mb: 10
+      retry_attempts: 1
+      enable_detailed_reporting: false
+      parallel_processing: false
+
+  balanced:
+    name: "Balanced Optimization"
+    description: "Balanced optimization for general use with moderate performance gains"
+    
+    windows_optimization:
+      clean_cache: true
+      optimize_services: true
+      optimize_registry: false
+      optimize_memory: true
+      aggressive_cleanup: false
+      safe_mode: false
+    
+    wsl_optimization:
+      optimize_distribution: true
+      compress_vhdx: true
+      clean_package_cache: true
+      optimize_kernel: false
+      update_packages: false
+    
+    vhdx_optimization:
+      enable_optimization: true
+      optimization_level: "Balanced"
+      create_backup: true
+      parallel_processing: false
+      minimum_file_size_mb: 500
+      max_concurrent_optimizations: 2
+    
+    performance_monitoring:
+      enable_monitoring: true
+      sample_interval_seconds: 60
+      enable_realtime_display: true
+      enable_predictive_analysis: false
+      monitoring_duration_minutes: 60
+    
+    advanced:
+      create_backup: true
+      run_performance_test: true
+      log_level: "Standard"
+      max_log_size_mb: 15
+      retry_attempts: 3
+      enable_detailed_reporting: true
+      parallel_processing: false
+
+  aggressive:
+    name: "Aggressive Optimization"
+    description: "Maximum optimization for advanced users and high-performance systems"
+    
+    windows_optimization:
+      clean_cache: true
+      optimize_services: true
+      optimize_registry: true
+      optimize_memory: true
+      aggressive_cleanup: true
+      safe_mode: false
+    
+    wsl_optimization:
+      optimize_distribution: true
+      compress_vhdx: true
+      clean_package_cache: true
+      optimize_kernel: true
+      update_packages: true
+    
+    vhdx_optimization:
+      enable_optimization: true
+      optimization_level: "Aggressive"
+      create_backup: true
+      parallel_processing: true
+      minimum_file_size_mb: 100
+      max_concurrent_optimizations: 4
+    
+    performance_monitoring:
+      enable_monitoring: true
+      sample_interval_seconds: 30
+      enable_realtime_display: true
+      enable_predictive_analysis: true
+      monitoring_duration_minutes: 120
+    
+    advanced:
+      create_backup: true
+      run_performance_test: true
+      log_level: "Comprehensive"
+      max_log_size_mb: 25
+      retry_attempts: 5
+      enable_detailed_reporting: true
+      parallel_processing: true
+
+  enterprise:
+    name: "Enterprise Optimization"
+    description: "Enterprise-grade optimization with full auditing and compliance features"
+    
+    windows_optimization:
+      clean_cache: true
+      optimize_services: true
+      optimize_registry: true
+      optimize_memory: true
+      aggressive_cleanup: false
+      safe_mode: false
+    
+    wsl_optimization:
+      optimize_distribution: true
+      compress_vhdx: true
+      clean_package_cache: true
+      optimize_kernel: true
+      update_packages: false
+    
+    vhdx_optimization:
+      enable_optimization: true
+      optimization_level: "Balanced"
+      create_backup: true
+      parallel_processing: true
+      minimum_file_size_mb: 200
+      max_concurrent_optimizations: 3
+    
+    performance_monitoring:
+      enable_monitoring: true
+      sample_interval_seconds: 45
+      enable_realtime_display: true
+      enable_predictive_analysis: true
+      monitoring_duration_minutes: 180
+    
+    advanced:
+      create_backup: true
+      run_performance_test: true
+      log_level: "Enterprise"
+      max_log_size_mb: 50
+      retry_attempts: 5
+      enable_detailed_reporting: true
+      parallel_processing: true
+      enable_audit_trail: true
+      enable_compliance_reporting: true
+      enable_auto_scheduling: false
+
+# ============================================================================
+# ENVIRONMENT SETTINGS
+# ============================================================================
+
+environment:
+  detected_environment: ""
+  is_corporate_managed: false
+  is_elevated: false
+  powershell_version: ""
+  operating_system: ""
+  wsl_version: ""
+  supported_vhdx_types:
+    - WSL
+    - Docker
+    - Hyper-V
+    - Generic
+  performance_counters_available: true
+
+# ============================================================================
+# FEATURE FLAGS
+# ============================================================================
+# Enable or disable specific features globally
+
+feature_flags:
+  enable_vhdx_optimization: true
+  enable_performance_analytics: true
+  enable_predictive_analysis: false
+  enable_parallel_processing: false
+  enable_advanced_reporting: true
+  enable_cloud_integration: false
+  enable_web_dashboard: false
+
+# ============================================================================
+# SYSTEM REQUIREMENTS
+# ============================================================================
+
+system_requirements:
+  minimum_powershell_version: "5.1"
+  
+  required_modules:
+    - ConfigurationManager
+    - WindowsOptimization
+    - WSLOptimization
+    - VHDXCompressionEngine
+    - PerformanceAnalytics
+  
+  optional_modules:
+    - Hyper-V
+  
+  minimum_disk_space_gb: 5
+  minimum_memory_gb: 4
+  recommended_cpu_cores: 4
+
+# ============================================================================
+# COMPLIANCE SETTINGS
+# ============================================================================
+# Enterprise compliance and audit requirements
+
+compliance_settings:
+  enable_audit_logging: true
+  require_backup_before_optimization: true
+  max_allowed_optimization_impact: 0.25
+  require_administrator_approval: false
+  enable_data_retention_policy: true
+  data_retention_days: 90
+  enable_encrypted_logging: false
+
+# ============================================================================
+# LOGGING CONFIGURATION
+# ============================================================================
+
+logging:
+  default_log_level: "Standard"
+  log_directory: "logs"
+  max_log_file_size_mb: 10
+  max_log_files: 5
+  log_format: "%(timestamp)s [%(level)s] %(message)s"
+  enable_console_logging: true
+  enable_file_logging: true
+  
+  # Log levels by component
+  component_log_levels:
+    vhdx_optimization: "Detailed"
+    performance_monitoring: "Standard"
+    windows_optimization: "Standard"
+    wsl_optimization: "Detailed"
+
+# ============================================================================
+# UI DISPLAY SETTINGS
+# ============================================================================
+
+ui_display:
+  # ASCII-only mode (no Unicode characters like emojis, box-drawing chars)
+  ascii_only_mode: true
+  
+  # Status symbols (ASCII)
+  symbols:
+    success: "[OK]"
+    error: "[ERROR]"
+    warning: "[WARN]"
+    info: "[INFO]"
+    progress: "[>]"
+    backup: "[SAVE]"
+    monitor: "[STATS]"
+    
+  # Banner style
+  banner:
+    style: "simple"  # simple, double, single
+    width: 70
+    title: "Professional Windows & WSL Optimization Suite"
+    subtitle: "Version 4.0.0 - Cross-Platform Edition"
+  
+  # Color scheme (for GUI only, CLI uses colorama)
+  colors:
+    success: "green"
+    error: "red"
+    warning: "yellow"
+    info: "blue"
+    background_light: "#FFFFFF"
+    background_dark: "#1E1E1E"
+    text_light: "#000000"
+    text_dark: "#FFFFFF"
+
+# ============================================================================
+# GUI SETTINGS
+# ============================================================================
+
+gui:
+  enable_desktop_gui: true
+  enable_web_gui: true
+  web_gui_port: 8080
+  web_gui_host: "localhost"
+  auto_refresh_interval_seconds: 5
+  
+  # Theme settings
+  theme:
+    mode: "system"  # system, light, dark
+    follow_system: true
+    light_theme: "clam"  # ttk theme for light mode
+    dark_theme: "alt"    # ttk theme for dark mode
+  
+  # Configuration editor settings
+  config_editor:
+    enable_editing: true
+    allow_create_profile: true
+    allow_copy_profile: true
+    allow_delete_profile: false  # Safety: keep default profiles
+    validate_on_save: true
+    auto_backup_on_edit: true
+  
+# ============================================================================
+# CLI SETTINGS
+# ============================================================================
+
+cli:
+  enable_progress_bars: true
+  enable_colors: true
+  default_verbosity: "Normal"
+  confirm_destructive_actions: true
+  enable_preview_mode: true
+
+# ============================================================================
+# BACKUP SETTINGS
+# ============================================================================
+
+backup:
+  backup_directory: "backups"
+  backup_retention_days: 30
+  compress_backups: true
+  verify_backups: true
+  max_backup_size_gb: 50
+
+# ============================================================================
+# REPORTING SETTINGS
+# ============================================================================
+
+reporting:
+  report_directory: "reports"
+  report_format: "JSON"  # JSON, HTML, CSV
+  include_charts: true
+  include_recommendations: true
+  report_retention_days: 90
+  auto_generate_reports: true
+
+# ============================================================================
+# SCHEDULING SETTINGS
+# ============================================================================
+
+scheduling:
+  enable_scheduled_tasks: false
+  default_schedule: "Weekly"
+  schedule_day: "Sunday"
+  schedule_time: "02:00"
+  run_on_idle: false
+
+# ============================================================================
+# NETWORK SETTINGS
+# ============================================================================
+
+network:
+  enable_proxy: false
+  proxy_server: ""
+  proxy_port: 0
+  timeout_seconds: 30
+  max_retries: 3
+
+# ============================================================================
+# SECURITY SETTINGS
+# ============================================================================
+
+security:
+  require_elevation_prompt: true
+  validate_file_signatures: false
+  encrypt_sensitive_data: false
+  secure_delete_temp_files: false
+
+# ============================================================================
+# GUI SETTINGS
+# ============================================================================
+
+gui:
+  # GUI compatibility and fallback settings
+  auto_detect_environment: true
+  auto_fix_issues: true
+  preferred_gui: "Desktop"  # Desktop, Web, Auto
+  
+  # Desktop GUI settings
+  desktop:
+    enable: true
+    theme: "Modern"
+    window_width: 1200
+    window_height: 800
+    remember_position: true
+    enable_animations: true
+  
+  # Web GUI settings
+  web:
+    enable: true
+    port: 8080
+    auto_launch_browser: true
+    enable_https: false
+    theme: "Light"
+    refresh_interval_ms: 1000
+  
+  # WSL-specific GUI settings
+  wsl:
+    check_compatibility: true
+    auto_install_dependencies: true
+    repair_display_issues: true
+    prefer_wslg: true
+    fallback_to_web: true
+    
+    # X Server settings
+    x_server:
+      auto_detect: true
+      display_variable: "auto"  # auto, or specify like "localhost:0.0"
+      install_x11_apps: true
+    
+    # WSLg settings
+    wslg:
+      enable: true
+      use_wayland: false
+

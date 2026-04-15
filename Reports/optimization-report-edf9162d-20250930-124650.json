@@ -1,0 +1,56 @@
+{
+  "SessionId": "edf9162d",
+  "StartTime": "2025-09-30T12:46:32.4612493+03:00",
+  "EndTime": "2025-09-30T12:46:50.9497735+03:00",
+  "Duration": "00:00:18",
+  "OptimizationProfile": "Balanced",
+  "Results": [
+    {
+      "Type": "Performance Analysis",
+      "CPUUtilization": 92.0,
+      "MemoryUtilization": 92.09,
+      "DiskUtilization": 84.73,
+      "WSLDistributions": 2,
+      "VHDXSizeGB": 40.64,
+      "Status": "Completed",
+      "Recommendations": [
+        "High CPU usage detected - consider optimizing running processes",
+        "High memory usage detected - consider increasing RAM or closing applications",
+        "Large VHDX files detected - VHDX optimization recommended"
+      ]
+    },
+    {
+      "Type": "Component Store Cleanup",
+      "Status": "Simulated",
+      "Profile": "Balanced",
+      "InitialSizeGB": null
+    },
+    {
+      "Type": "Network Optimization",
+      "Status": "Simulated"
+    },
+    {
+      "Type": "Service Optimization",
+      "Status": "Simulated",
+      "Services": [
+        "Fax",
+        "Spooler",
+        "RemoteRegistry",
+        "TapiSrv",
+        "RetailDemo"
+      ]
+    }
+  ],
+  "Errors": [],
+  "Warnings": [
+    "Limited privileges - some optimizations may not be available",
+    "No WSL distributions detected"
+  ],
+  "Summary": {
+    "VHDXOptimizations": 0,
+    "TotalWarnings": 2,
+    "TotalErrors": 0,
+    "SpaceSaved": null,
+    "TotalOptimizations": 4
+  }
+}

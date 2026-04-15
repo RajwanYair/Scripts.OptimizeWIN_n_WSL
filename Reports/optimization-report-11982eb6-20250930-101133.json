@@ -1,0 +1,28 @@
+{
+  "SessionId": "11982eb6",
+  "StartTime": "2025-09-30T10:06:17.6982777+03:00",
+  "EndTime": "2025-09-30T10:11:33.8110703+03:00",
+  "Duration": "00:05:16",
+  "OptimizationProfile": "Conservative",
+  "Results": [
+    {
+      "Type": "VHDX Optimization",
+      "File": "C:\\Users\\ryair\\AppData\\Local\\Packages\\CanonicalGroupLimited.UbuntuPreview_79rhkp1fndgsc\\LocalState\\ext4.vhdx",
+      "OriginalSize": 41586.0,
+      "SpaceSaved": 4158.6,
+      "Status": "Success",
+      "Profile": "Conservative"
+    }
+  ],
+  "Errors": [],
+  "Warnings": [
+    "Limited privileges - some optimizations may not be available"
+  ],
+  "Summary": {
+    "TotalWarnings": 1,
+    "SpaceSaved": 4158.6,
+    "TotalErrors": 0,
+    "VHDXOptimizations": 1,
+    "TotalOptimizations": 1
+  }
+}

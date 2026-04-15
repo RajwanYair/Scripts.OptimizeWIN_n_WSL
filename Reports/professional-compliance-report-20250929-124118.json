@@ -1,0 +1,796 @@
+﻿{
+    "TestingSummary":  {
+                           "PassedTests":  20,
+                           "SkippedTests":  1,
+                           "TotalTests":  26,
+                           "FailedTests":  5,
+                           "OverallSuccessRate":  76.9,
+                           "WarningTests":  0
+                       },
+    "ReportVersion":  "2.0",
+    "ComplianceFramework":  "Enterprise Optimization Standards v4.0",
+    "DetailedResults":  [
+                            {
+                                "TestName":  "VHDXCompressionEngine File Existence",
+                                "Category":  "Module Infrastructure",
+                                "Status":  "PASS",
+                                "Message":  "Module file found at C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\VHDXCompressionEngine.psm1",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877364)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "VHDXCompressionEngine Import",
+                                "Category":  "Module Infrastructure",
+                                "Status":  "FAIL",
+                                "Message":  "Import failed: The running command stopped because the preference variable \"ErrorActionPreference\" or common parameter is set to Stop: At C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\VHDXCompressionEngine.psm1:106 char:1\r\n+ }\r\n+ ~\nUnexpected token \u0027}\u0027 in expression or statement.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\VHDXCompressionEngine.psm1:669 char:1\r\n+ }\r\n+ ~\nUnexpected token \u0027}\u0027 in expression or statement.",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877484)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "VHDX Engine Module Loading",
+                                "Category":  "VHDX Engine",
+                                "Status":  "FAIL",
+                                "Message":  "Cannot proceed with VHDX engine testing",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877500)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "PerformanceAnalytics File Existence",
+                                "Category":  "Module Infrastructure",
+                                "Status":  "PASS",
+                                "Message":  "Module file found at C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\PerformanceAnalytics.psm1",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877517)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "PerformanceAnalytics Import",
+                                "Category":  "Module Infrastructure",
+                                "Status":  "FAIL",
+                                "Message":  "Import failed: The running command stopped because the preference variable \"ErrorActionPreference\" or common parameter is set to Stop: At C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\PerformanceAnalytics.psm1:624 char:112\r\n+ ... alFreeSpaceGB)GB free ($($storage.OverallUtilizationPercent)% used)\"  ...\r\n+                                                                  ~\nYou must provide a value expression following the \u0027%\u0027 operator.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\PerformanceAnalytics.psm1:624 char:113\r\n+ ... eSpaceGB)GB free ($($storage.OverallUtilizationPercent)% used)\" -Fore ...\r\n+                                                              ~~~~\nUnexpected token \u0027used\u0027 in expression or statement.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\PerformanceAnalytics.psm1:624 char:112\r\n+ ... alFreeSpaceGB)GB free ($($storage.OverallUtilizationPercent)% used)\"  ...\r\n+                                                                  ~\nMissing closing \u0027)\u0027 in expression.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\PerformanceAnalytics.psm1:573 char:25\r\n+     if ($IncludeTrends) {\r\n+                         ~\nMissing closing \u0027}\u0027 in statement block or type definition.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\PerformanceAnalytics.psm1:39 char:38\r\n+ function Start-PerformanceMonitoring {\r\n+                                      ~\nMissing closing \u0027}\u0027 in statement block or type definition.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\PerformanceAnalytics.psm1:624 char:117\r\n+ ... SpaceGB)GB free ($($storage.OverallUtilizationPercent)% used)\" -Foreg ...\r\n+                                                                 ~\nUnexpected token \u0027)\u0027 in expression or statement.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\PerformanceAnalytics.psm1:629 char:23\r\n+         Write-Host \"  ðŸ§ WSL: $($wsl.DistributionCount) distros, $( ...\r\n+                       ~~~~\nUnexpected token \u0027ðŸ§\u0027 in expression or statement.\r\n\r\nAt C:\\Users\\ryair\\OneDrive - Intel Corporation\\Documents\\MyScripts\\Scripts.OptimizeWIN_n_WSL\\Modules\\PerformanceAnalytics.psm1:705 char:104\r\n+ ... tion is $($Sample.Metrics.Storage.OverallUtilizationPercent)% (\u003e85%)\"\r\n+                                                                         ~\nThe string is missing the terminator: \".",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877549)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Performance Analytics Module Loading",
+                                "Category":  "Performance Analytics",
+                                "Status":  "FAIL",
+                                "Message":  "Cannot proceed with performance analytics testing",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877553)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Professional Configuration File",
+                                "Category":  "Configuration Management",
+                                "Status":  "PASS",
+                                "Message":  "Professional config file exists",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877579)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Configuration Structure Validation",
+                                "Category":  "Configuration Management",
+                                "Status":  "PASS",
+                                "Message":  "All required configuration sections present",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877827)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Conservative Profile Structure",
+                                "Category":  "Configuration Management",
+                                "Status":  "PASS",
+                                "Message":  "Profile structure complete",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877857)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Conservative VHDX Settings",
+                                "Category":  "Configuration Management",
+                                "Status":  "PASS",
+                                "Message":  "Valid VHDX optimization level: Conservative",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877864)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Balanced Profile Structure",
+                                "Category":  "Configuration Management",
+                                "Status":  "PASS",
+                                "Message":  "Profile structure complete",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877873)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Balanced VHDX Settings",
+                                "Category":  "Configuration Management",
+                                "Status":  "PASS",
+                                "Message":  "Valid VHDX optimization level: Balanced",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877876)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Aggressive Profile Structure",
+                                "Category":  "Configuration Management",
+                                "Status":  "PASS",
+                                "Message":  "Profile structure complete",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877884)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Aggressive VHDX Settings",
+                                "Category":  "Configuration Management",
+                                "Status":  "PASS",
+                                "Message":  "Valid VHDX optimization level: Aggressive",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877890)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Enterprise Profile Structure",
+                                "Category":  "Configuration Management",
+                                "Status":  "PASS",
+                                "Message":  "Profile structure complete",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877902)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Enterprise VHDX Settings",
+                                "Category":  "Configuration Management",
+                                "Status":  "PASS",
+                                "Message":  "Valid VHDX optimization level: Balanced",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877908)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Audit Logging Capability",
+                                "Category":  "Enterprise Features",
+                                "Status":  "PASS",
+                                "Message":  "Audit logging functional",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138877999)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:17 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Backup Infrastructure",
+                                "Category":  "Enterprise Features",
+                                "Status":  "PASS",
+                                "Message":  "Backup directory creation successful",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138878045)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:18 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Compliance Reporting",
+                                "Category":  "Enterprise Features",
+                                "Status":  "PASS",
+                                "Message":  "Compliance report generation successful",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138878105)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:18 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Professional Suite Script",
+                                "Category":  "Suite Integration",
+                                "Status":  "PASS",
+                                "Message":  "Suite script found",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138878132)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:18 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Suite Script Syntax",
+                                "Category":  "Suite Integration",
+                                "Status":  "FAIL",
+                                "Message":  "3 syntax errors found",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138878178)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:18 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Suite Script Parameters",
+                                "Category":  "Suite Integration",
+                                "Status":  "PASS",
+                                "Message":  "Professional parameter structure found",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138878186)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:18 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Module Dependencies",
+                                "Category":  "Suite Integration",
+                                "Status":  "PASS",
+                                "Message":  "All required modules available",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138878206)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:18 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Module Loading Benchmark",
+                                "Category":  "Benchmarks",
+                                "Status":  "PASS",
+                                "Message":  "Loaded 2 modules in 58.9076ms",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138878318)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:18 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "Metrics Collection Benchmark",
+                                "Category":  "Benchmarks",
+                                "Status":  "SKIP",
+                                "Message":  "Metrics collection function not available",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138878715)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:18 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            },
+                            {
+                                "TestName":  "File I/O Benchmark",
+                                "Category":  "Benchmarks",
+                                "Status":  "PASS",
+                                "Message":  "File I/O completed in 12.0973ms",
+                                "Details":  "",
+                                "Data":  null,
+                                "Timestamp":  {
+                                                  "value":  "\/Date(1759138878747)\/",
+                                                  "DisplayHint":  2,
+                                                  "DateTime":  "Monday, September 29, 2025 12:41:18 PM"
+                                              },
+                                "Duration":  {
+                                                 "Ticks":  0,
+                                                 "Days":  0,
+                                                 "Hours":  0,
+                                                 "Milliseconds":  0,
+                                                 "Minutes":  0,
+                                                 "Seconds":  0,
+                                                 "TotalDays":  0,
+                                                 "TotalHours":  0,
+                                                 "TotalMilliseconds":  0,
+                                                 "TotalMinutes":  0,
+                                                 "TotalSeconds":  0
+                                             }
+                            }
+                        ],
+    "TestSuiteVersion":  "2.0",
+    "SessionId":  "98daf3f6",
+    "CategoryResults":  {
+                            "Performance Analytics":  {
+                                                          "Total":  1,
+                                                          "Warnings":  0,
+                                                          "Passed":  0,
+                                                          "Skipped":  0,
+                                                          "Failed":  1
+                                                      },
+                            "Benchmarks":  {
+                                               "Total":  3,
+                                               "Warnings":  0,
+                                               "Passed":  2,
+                                               "Skipped":  1,
+                                               "Failed":  0
+                                           },
+                            "Module Infrastructure":  {
+                                                          "Total":  4,
+                                                          "Warnings":  0,
+                                                          "Passed":  2,
+                                                          "Skipped":  0,
+                                                          "Failed":  2
+                                                      },
+                            "VHDX Engine":  {
+                                                "Total":  1,
+                                                "Warnings":  0,
+                                                "Passed":  0,
+                                                "Skipped":  0,
+                                                "Failed":  1
+                                            },
+                            "Enterprise Features":  {
+                                                        "Total":  3,
+                                                        "Warnings":  0,
+                                                        "Passed":  3,
+                                                        "Skipped":  0,
+                                                        "Failed":  0
+                                                    },
+                            "Configuration Management":  {
+                                                             "Total":  10,
+                                                             "Warnings":  0,
+                                                             "Passed":  10,
+                                                             "Skipped":  0,
+                                                             "Failed":  0
+                                                         },
+                            "Suite Integration":  {
+                                                      "Total":  4,
+                                                      "Warnings":  0,
+                                                      "Passed":  3,
+                                                      "Skipped":  0,
+                                                      "Failed":  1
+                                                  }
+                        },
+    "ComplianceStatus":  {
+                             "CriticalFailures":  2,
+                             "OverallStatus":  "NON-COMPLIANT",
+                             "RequirementsMetPercentage":  76.9
+                         },
+    "GeneratedAt":  {
+                        "value":  "\/Date(1759138878823)\/",
+                        "DisplayHint":  2,
+                        "DateTime":  "Monday, September 29, 2025 12:41:18 PM"
+                    },
+    "Recommendations":  [
+                            "Address failed test: VHDXCompressionEngine Import in category Module Infrastructure",
+                            "Address failed test: VHDX Engine Module Loading in category VHDX Engine",
+                            "Address failed test: PerformanceAnalytics Import in category Module Infrastructure",
+                            "Address failed test: Performance Analytics Module Loading in category Performance Analytics",
+                            "Address failed test: Suite Script Syntax in category Suite Integration"
+                        ],
+    "BenchmarkResults":  {
+                             "FileIO":  {
+                                            "Duration":  {
+                                                             "Ticks":  120973,
+                                                             "Days":  0,
+                                                             "Hours":  0,
+                                                             "Milliseconds":  12,
+                                                             "Minutes":  0,
+                                                             "Seconds":  0,
+                                                             "TotalDays":  1.4001504629629629E-07,
+                                                             "TotalHours":  3.3603611111111109E-06,
+                                                             "TotalMilliseconds":  12.0973,
+                                                             "TotalMinutes":  0.00020162166666666667,
+                                                             "TotalSeconds":  0.0120973
+                                                         },
+                                            "IORate":  1614.51,
+                                            "DataSizeKB":  19.53
+                                        },
+                             "ModuleLoading":  {
+                                                   "Duration":  {
+                                                                    "Ticks":  589076,
+                                                                    "Days":  0,
+                                                                    "Hours":  0,
+                                                                    "Milliseconds":  58,
+                                                                    "Minutes":  0,
+                                                                    "Seconds":  0,
+                                                                    "TotalDays":  6.8180092592592586E-07,
+                                                                    "TotalHours":  1.6363222222222221E-05,
+                                                                    "TotalMilliseconds":  58.9076,
+                                                                    "TotalMinutes":  0.00098179333333333328,
+                                                                    "TotalSeconds":  0.0589076
+                                                                },
+                                                   "ModulesLoaded":  2,
+                                                   "LoadingRate":  33.95
+                                               }
+                         }
+}

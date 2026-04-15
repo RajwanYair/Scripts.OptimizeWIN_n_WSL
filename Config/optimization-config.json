@@ -1,0 +1,93 @@
+{
+  "DeepWindowsClean": false,
+  "ResetBase": false,
+  "CompactOS": false,
+  "PruneDocker": false,
+  "SetSparse": true,
+  "Aggressive": false,
+  "CreateBackup": true,
+  "MaxRetries": 3,
+  "RetryDelaySeconds": 5,
+  "LogLevel": "Info",
+      "Balanced": {
+      "Name": "Balanced Optimization",
+      "Description": "Balanced optimization for general use with moderate performance gains",
+      "WindowsOptimization": {
+        "CleanCache": true,
+        "OptimizeServices": true,
+        "OptimizeRegistry": false,
+        "OptimizeMemory": true,
+        "AggressiveCleanup": false,
+        "SafeMode": false
+      },
+      "WSLOptimization": {
+        "OptimizeDistribution": true,
+        "CompressVHDX": true,
+        "CleanPackageCache": true,
+        "OptimizeKernel": false,
+        "UpdatePackages": false
+      },
+      "VHDXOptimization": {
+        "EnableOptimization": true,
+        "OptimizationLevel": "Balanced",
+        "CreateBackup": true,
+        "ParallelProcessing": false,
+        "MinimumFileSizeMB": 500
+      },
+      "PerformanceMonitoring": {
+        "EnableMonitoring": true,
+        "SampleIntervalSeconds": 60,
+        "EnableRealTimeDisplay": true,
+        "EnablePredictiveAnalysis": false
+      },
+      "Advanced": {
+        "CreateBackup": true,
+        "RunPerformanceTest": true,
+        "LogLevel": "Standard",
+        "MaxLogSizeMB": 15,
+        "RetryAttempts": 3,
+        "EnableDetailedReporting": true
+      }
+    },
+  "CustomCleanupPaths": [
+    "%TEMP%",
+    "%USERPROFILE%\\AppData\\Local\\Temp",
+    "%USERPROFILE%\\AppData\\Local\\Microsoft\\Windows\\Temporary Internet Files",
+    "%SystemRoot%\\Temp"
+  ],
+  "ExcludedOperations": [],
+  "NotificationSettings": {
+    "EnableEmailNotifications": false,
+    "EmailAddress": "",
+    "SMTPServer": ""
+  },
+  "AdvancedSettings": {
+    "MaxParallelOperations": 4,
+    "EnableDetailedProgress": true,
+    "CreatePerformanceReport": true,
+    "EnablePerformanceMonitoring": true,
+    "LogRetentionDays": 30,
+    "MaxLogSizeMB": 50
+  },
+  "WSLSettings": {
+    "EnableSparseVHD": true,
+    "MemoryLimit": "4GB",
+    "ProcessorCount": 2,
+    "AutoMemoryReclaim": "gradual",
+    "CompactVHDAfterOptimization": true
+  },
+  "WindowsSettings": {
+    "CleanWindowsUpdateCache": false,
+    "CleanPrefetchFiles": true,
+    "CleanEventLogs": false,
+    "OptimizeStartupPrograms": false,
+    "CleanRecycleBin": true
+  },
+  "DockerSettings": {
+    "PruneImages": true,
+    "PruneContainers": true,
+    "PruneVolumes": false,
+    "PruneNetworks": true,
+    "PruneAll": false
+  }
+}
