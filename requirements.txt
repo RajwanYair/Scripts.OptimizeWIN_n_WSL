@@ -426,7 +426,7 @@ googletrans==4.0.0rc1
 deep-translator>=1.11.4
 
 # Fast JPEG processing - INSTALLED SUCCESSFULLY (requires libturbojpeg library)
-PyTurboJPEG>=1.7.5
+PyTurboJPEG>=2.2.0
 
 # NVIDIA GPU monitoring - INSTALLED SUCCESSFULLY (requires NVIDIA drivers for functionality)
 nvidia-ml-py>=12.535.0
