@@ -294,7 +294,7 @@ py-cpuinfo>=9.0.0
 pandas>=2.1.0
 
 # Data visualization
-matplotlib>=3.8.0
+matplotlib>=3.9.4
 
 # Interactive charts and graphs
 plotly>=5.15.0
