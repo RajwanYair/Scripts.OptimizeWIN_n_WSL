@@ -253,7 +253,7 @@ passlib[bcrypt]>=1.7.4
 python-magic>=0.4.27
 
 # EXIF data from images
-exifread>=3.0.0
+exifread>=3.5.1
 
 # ============================================================================
 # LINUX DISTRIBUTION & PACKAGE MANAGEMENT
